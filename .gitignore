@@ -1,0 +1,42 @@
+# Ignore the vscode directory
+**/.vscode/
+
+# Ignore python cache files
+**/__pycache__/
+
+# Ignore tmp files
+**/tmp/*
+!**/tmp/.gitkeep
+
+# Ignore datasets
+thsr_ocr/datasets/20250825
+
+*.env
+
+/.local-web/
+/frontend/.npm-cache/
+/frontend/node_modules/
+/frontend/dist/
+
+# Private configuration and runtime data
+.env
+.env.*
+!.env.example
+*.env
+*.log
+*.log.*
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+*.pfx
+*.p12
+.thsr/
+.local-web/
+.venv/
+scheduler.json
+thsr_scheduler.json
+*.local.cmd
+run_server_forever.cmd
+*搶票網頁.cmd

@@ -1,0 +1,30 @@
+# Ignore tmp directory
+tmp/
+
+# Private configuration and runtime data
+.env
+.env.*
+!.env.example
+*.env
+*.log
+*.log.*
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+*.pfx
+*.p12
+.thsr/
+.local-web/
+.venv/
+scheduler.json
+thsr_scheduler.json
+*.local.cmd
+run_server_forever.cmd
+*搶票網頁.cmd
+.git/
+**/__pycache__/
+frontend/node_modules/
+frontend/dist/
+frontend/.npm-cache/
